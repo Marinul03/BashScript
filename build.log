@@ -1,0 +1,9 @@
+[OK]
+2/main.cpp: In function ‘int main()’:
+2/main.cpp:4:38: error: expected ‘;’ before ‘return’
+    4 |         std::cout<<"Mi-e foarte somn"
+      |                                      ^
+      |                                      ;
+    5 |         return 0;
+      |         ~~~~~~                        
+[FAIL]
